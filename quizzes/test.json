@@ -1,0 +1,40 @@
+{
+  "id": "test",
+  "title": "Test Quiz",
+  "description": "Tests all four question types",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the largest ocean on Earth?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "correct": 3,
+      "explanation": "The Pacific Ocean covers more than 30% of the Earth's surface."
+    },
+    {
+      "id": "q2",
+      "type": "true_false",
+      "question": "Sharks are mammals.",
+      "correct": false,
+      "explanation": "Sharks are fish. Mammals breathe air and nurse their young with milk."
+    },
+    {
+      "id": "q3",
+      "type": "short_answer",
+      "question": "What planet is known as the Red Planet?",
+      "correct": ["mars", "Mars"],
+      "caseSensitive": false,
+      "explanation": "Mars gets its red colour from iron oxide (rust) on its surface."
+    },
+    {
+      "id": "q4",
+      "type": "image",
+      "question": "What country does this flag belong to?",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg",
+      "imageAlt": "Flag with red and white stripes and a blue canton with stars",
+      "options": ["Australia", "United Kingdom", "United States", "New Zealand"],
+      "correct": 2,
+      "explanation": "The 50 stars represent the 50 states, and the 13 stripes represent the original colonies."
+    }
+  ]
+}
